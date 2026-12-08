@@ -5,7 +5,7 @@ from datetime import date
 from difflib import SequenceMatcher
 from pathlib import Path
 from urllib.parse import urlparse
-
+from service_finder import build_service_finder_tab
 import gradio as gr
 
 from chatbot import answer_question
@@ -392,6 +392,8 @@ def build_app():
                                  cache_examples=False)
                 if examples:
                     gr.Examples(examples=examples, inputs=chat_input, cache_examples=False)
+            with gr.Tab("Which service do I need?"):
+                build_service_finder_tab()
 
         # ---- Wiring: navigation ----
         go_services.click(lambda: gr.Tabs(selected="services"), outputs=tabs)

@@ -1,0 +1,27 @@
+{
+    "scholarship": [
+        "Income Certificate",
+        "Caste Certificate",
+        "Residence Certificate"
+    ],
+    "admission": [
+        "Residence Certificate",
+        "Caste Certificate",
+        "Income Certificate",
+        "Birth Certificate"
+    ],
+    "government job": [
+        "Caste Certificate",
+        "Residence Certificate",
+        "Birth Certificate"
+    ],
+    "bank loan": [
+        "Income Certificate",
+        "Residence Certificate"
+    ],
+    "farming": [
+        "Income Certificate",
+        "Residence Certificate"
+    ],
+    "other": []
+}

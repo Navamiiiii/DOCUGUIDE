@@ -1,10 +1,10 @@
-"""Checks for i18n.py. Run from the project root:  python tests/test_i18n.py"""
+"""Checks for i18n.py. Run from the project root:  python3 test_i18n.py"""
 import ast
 import os
 import string
 import sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, ROOT)
 
 import i18n

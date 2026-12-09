@@ -6,3 +6,4 @@ scikit-learn
 rapidfuzz
 # Optional, only if you need browser automation for JS-rendered public pages:
 playwright
+deep-translator>=1.11,<2

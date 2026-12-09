@@ -393,7 +393,7 @@ def build_app():
                 if examples:
                     gr.Examples(examples=examples, inputs=chat_input, cache_examples=False)
             with gr.Tab("Which service do I need?"):
-                build_service_finder_tab()
+                build_service_finder_tab(language)
 
         # ---- Wiring: navigation ----
         go_services.click(lambda: gr.Tabs(selected="services"), outputs=tabs)

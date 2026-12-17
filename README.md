@@ -203,8 +203,13 @@ sequenceDiagram
 
 
 ### Kannada interface
+<img width="850" height="632" alt="image" src="https://github.com/user-attachments/assets/073e33a0-64d9-406d-a61d-c0d00089deef" />
 
-![Kannada UI](docs/screenshots/kannada.png)
+<img width="895" height="583" alt="image" src="https://github.com/user-attachments/assets/cad62739-0e50-4bf1-b755-73f97be32105" />
+
+<img width="966" height="633" alt="image" src="https://github.com/user-attachments/assets/f7493d3a-d759-43eb-91a8-b71692bb9ac8" />
+
+<img width="873" height="642" alt="image" src="https://github.com/user-attachments/assets/49559aaf-3a3e-404f-a8d6-a61ef6261988" />
 
 _The same interface after switching the language dropdown to Kannada._
 

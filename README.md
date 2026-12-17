@@ -60,11 +60,15 @@ Government service information is spread across portals and pop-ups, and is ofte
 > Replace the placeholders below with your team's actual names, roll numbers and contributions. Roles are inferred from the project files.
 
 | Member | Name | Roll no.| Role | Main files |
-|---|---|---|---|
+
 | Member 1 | J Navami | 4SO24CB027 | Data collection: scraping and extraction of Seva Sindhu pages | `scraper.py`, `test_popup.py`, `test_caste.py`, `test_residence.py`, `test_birth.py` |Dataset and data management: JSON conversion, validation, lookup | `convert_all_services.py`, `convert_to_json.py`, `validate_json.py`, `data_manager.py`, `data/` |
+
 | Member 2| Thanusri | 4SO24CB029 |NLP and chatbot: entity/intent recognition and grounded answers | `nlp.py`, `chatbot.py`, `tests/test_chatbot.py` |
+
 | Member 3 | Jessel Ruby Crasta| 4SO24CB028 |User interface: Gradio frontend, search, verification display | `app.py`, `tests/test_app.py` |
+
 | Member 4 | Gladson Mascerenas | 4SO24CB025 | Bilingual support and purpose-based Service Finder | `i18n.py`, `service_finder.py`, `test_i18n.py`, `tests/test_service_finder.py` |
+
 | Member 5| Haafil| 4SO24CB026 | Added a feature called "what service do u want"
 
 **Guide / mentor:** Enter lecturer's name
